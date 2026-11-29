@@ -1,3 +1,5 @@
+**简体中文** | [English](README_EN.md)
+
 # 🧊 PCLabel - 点云 3D 标注平台
 
 <div align="center">
