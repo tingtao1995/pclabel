@@ -9,8 +9,9 @@
 [![Vue](https://img.shields.io/badge/Vue-3.x-4FC08D?style=flat&logo=vue.js&logoColor=white)](https://vuejs.org)
 [![Three.js](https://img.shields.io/badge/Three.js-r170-000000?style=flat&logo=three.js&logoColor=white)](https://threejs.org)
 [![SQLite](https://img.shields.io/badge/SQLite-WAL-003B57?style=flat&logo=sqlite&logoColor=white)](https://sqlite.org)
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue?style=flat&logo=apache&logoColor=white)](LICENSE)
 
-[概览](#-概览) • [功能](#-功能) • [快速开始](#-快速开始) • [界面预览](#-界面预览) • [使用流程](#-使用流程) • [部署](#-部署) • [技术栈](#-技术栈) • [FAQ](#-faq)
+[概览](#-概览) • [功能](#-功能) • [快速开始](#-快速开始) • [界面预览](#-界面预览) • [使用流程](#-使用流程) • [部署](#-部署) • [技术栈](#-技术栈) • [FAQ](#-faq) • [许可证](#-许可证)
 
 **适用场景**：自动驾驶、机器人、测绘等领域点云的单帧 / 序列标注、审核与成果导出
 
@@ -574,6 +575,26 @@ A：同一文件 / 序列同时只允许一个持有编辑锁的用户编辑；�
 - 点云渲染为自研 Three.js 实现，未集成 Potree / PDAL；大数据量依赖预览层级与点数预算
 - 文件存储为本地目录，不支持对象存储；如需多实例部署请自行改造存储与锁
 
-2590183
+---
 
-2579661
+## 📜 许可证
+
+本项目采用 **Apache License 2.0** 开源许可证，完整条款见 [LICENSE](LICENSE) 文件。
+
+```
+Copyright 2026 tingtao1995
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+```
+
+> 允许商用、修改、分发，并提供专利授权；分发时需保留版权与许可声明，并以显著方式标明修改内容。本项目按「原样」提供，不附带任何明示或暗示的担保。
