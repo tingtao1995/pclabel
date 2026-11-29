@@ -1,0 +1,64 @@
+server:
+  address: 0.0.0.0
+  port: 1029
+
+spring:
+  application:
+    name: pclabel
+  datasource:
+    url: jdbc:sqlite:${PCLABEL_DB:./data/pclabel.db}?journal_mode=WAL&busy_timeout=5000&foreign_keys=on
+    driver-class-name: org.sqlite.JDBC
+    hikari:
+      maximum-pool-size: 8
+      minimum-idle: 1
+      connection-timeout: 10000
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema.sql
+      continue-on-error: false
+  servlet:
+    multipart:
+      max-file-size: 64MB
+      max-request-size: 64MB
+  jackson:
+    default-property-inclusion: non_null
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+  global-config:
+    banner: false
+    db-config:
+      id-type: auto
+
+pclabel:
+  jwt:
+    secret: ${JWT_SECRET:pclabel-dev-secret-please-change-0123456789abcdef}
+    access-ttl-minutes: 120
+    refresh-ttl-days: 7
+  storage:
+    root: ${PCLABEL_STORAGE:./data/storage}
+  upload:
+    temp-dir: ${PCLABEL_UPLOAD_TMP:./data/upload-tmp}
+    chunk-size: 8388608
+    allowed-formats: pcd,ply,bin,las,laz,xyz,txt
+  convert:
+    max-concurrency: 2
+  camera:
+    scan-root: ${PCLABEL_CAMERA_SCAN_ROOT:}
+  import:
+    allowed-roots: ${PCLABEL_IMPORT_ROOTS:}
+  cors:
+    allowed-origins: http://localhost:5173,http://127.0.0.1:5173,http://192.168.2.15:5173
+  render:
+    default-point-budget: 2000000
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+
+logging:
+  level:
+    com.pclabel: INFO
+    org.springframework.security: WARN

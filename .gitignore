@@ -1,0 +1,29 @@
+# ---- Build output ----
+backend/target/
+frontend/dist/
+frontend/node_modules/
+frontend/tsconfig.tsbuildinfo
+
+# ---- Logs ----
+*.log
+logs/
+
+# ---- Runtime data (SQLite DB + local file storage) ----
+backend/data/
+data/
+
+# ---- Environment / secrets ----
+.env
+.env.*
+*.local
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+
+# ---- IDE / OS ----
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
